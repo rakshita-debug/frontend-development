@@ -1,0 +1,30 @@
+.form
+{
+  
+     background:  #e1d4c2;
+    padding: 10px;
+    color:black;
+    font-size: 20PX;
+
+}
+body{
+     background-color: #8d6e63;
+}
+.ABC
+{
+    text-transform: uppercase;
+}
+.CONTAINER
+{
+    background:  #e1d4c2;
+
+    
+}
+ footer
+    {
+      background:  #e1d4c2;
+        display: block;
+        padding: 25px;
+        font-size: 20px;
+        font-weight: 1PX;
+    }

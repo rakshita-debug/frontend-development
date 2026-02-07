@@ -1,0 +1,78 @@
+body
+{
+    background-color: #e1d4c2;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav
+{
+    color:white;
+    padding: 40px;
+    background-color: #6e473b;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    align-items: center;
+    text-decoration: none;
+    
+}
+.nav input{
+    width: 600px;
+    font-family: arial;
+}
+#headding
+{
+    text-transform: capitalize;
+}
+.container
+{
+    display: grid;
+    grid-gap: 50px;
+    grid-template-columns: 320px 320px 320px 320px;
+    margin: 20px;
+    padding: 2px;
+}
+
+
+
+
+
+.image1
+{
+    width:200px;
+    height: 300PX;
+
+    border-color: black;
+    border-width: 1px;
+    background-color: beige;
+    padding: 50px;
+    border-radius:10%;
+    font-size: 15PX;
+}
+.image2
+{
+    width:200PX;
+    height:300px ;
+    border-color: black;
+    border-width: 1px;
+    background-color: beige;
+    padding: 50px;
+    border-radius:10%
+}
+.links
+{
+    word-spacing: 50px;
+    text-decoration: none;
+    
+}
+
+.curved-image
+{
+    border-radius: 25px;
+}
+    footer
+    {
+        background-color: #6e473b;
+        display: block;
+        padding: 25px;
+        font-size: 20px;
+    }

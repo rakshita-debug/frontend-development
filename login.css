@@ -1,0 +1,22 @@
+h4
+{
+    text-transform: uppercase;
+}
+body
+{
+     background-color:  #e1d4c2;
+}
+header
+{
+      background-color: #6e473b;
+     padding: 15PX;
+     color: white;
+
+}
+ footer
+    {
+       background-color: #8d6e63;
+        display: block;
+        padding: 15px;
+        font-size: 20px;
+    }
